@@ -1,4 +1,4 @@
-# GitHub Codespaces ♥️ React
+git remote set-url origin https://github.com/jkritsch4/SideArm-Sports-MaxPreps-Data.git# GitHub Codespaces ♥️ React
 
 Welcome to your shiny new Codespace running React! We've got everything fired up and running for you to explore React.
 
