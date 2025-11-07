@@ -1,0 +1,4 @@
+scrapy==2.11.2
+scrapy-zyte-api==0.24.1
+pydantic==2.8.2
+scrapy-spider-metadata==0.7.1

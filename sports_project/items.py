@@ -1,0 +1,33 @@
+import scrapy
+
+class EventItem(scrapy.Item):
+    team = scrapy.Field()
+    opponent = scrapy.Field()
+    sport = scrapy.Field()
+    season = scrapy.Field()
+    game_date = scrapy.Field()
+    game_time = scrapy.Field()
+    home_away = scrapy.Field()
+    location = scrapy.Field()
+    city_state = scrapy.Field()
+    status = scrapy.Field()
+    result = scrapy.Field()
+    score_team = scrapy.Field()
+    score_opponent = scrapy.Field()
+    conference_game = scrapy.Field()
+    source_url = scrapy.Field()
+    source_system = scrapy.Field()
+    game_id = scrapy.Field()
+    last_seen_utc = scrapy.Field()
+
+class StandingItem(scrapy.Item):
+    league_name = scrapy.Field()
+    team = scrapy.Field()
+    overall_wins = scrapy.Field()
+    overall_losses = scrapy.Field()
+    conference_wins = scrapy.Field()
+    conference_losses = scrapy.Field()
+    rank = scrapy.Field()
+    source_url = scrapy.Field()
+    source_system = scrapy.Field()
+    last_seen_utc = scrapy.Field()
